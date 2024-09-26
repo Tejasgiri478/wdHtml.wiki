@@ -1,0 +1,1 @@
+This wiki page provides a comprehensive overview of HTML fundamentals. It's intended as a resource for beginners and those looking to refresh their knowledge. If you have any questions or suggestions, please feel free to contribute to this page or open an issue.
